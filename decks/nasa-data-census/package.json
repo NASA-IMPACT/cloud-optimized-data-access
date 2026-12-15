@@ -20,7 +20,7 @@
     "esbuild@0.28.2": true
   },
   "overrides": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "image-size": "^2.0.4"
   }
 }
