@@ -11,6 +11,7 @@ DMR++ sidecars still describe their files, and decks for the working group.
 | `benchmarks/trade_study/` | The benchmark harness: any dataset and arm, the same questions, time to first byte in parts, a correctness gate, paired speedups and figures. Its README has the status of every arm, the protocol, and a map of the code. |
 | `results/trade_study/` | Committed runs, probes, gate verdicts and superchunk tables. |
 | `decks/coda-presentation/` | The CODA talk of 3 November 2026, "One file is easy" (Slidev). |
+| `decks/nasa-data-census/` | "Two surveys of NASA's archive": an overview of EarthDataVirtualizabilityScore and virtual-zarr-coverage for a census of NASA data (Slidev). |
 | `dmrpp/`, `results/dmrpp/` | The DMR++ study: which sidecars are older than their data files, and whether they still describe them. Its README has the pipeline. Needs the `dmrpp` extra. |
 | `benchmarks/cost/data/`, `scripts/cmr_cloud_inventory.py` | An inventory of every cloud-hosted CMR collection, and the script that rebuilds it from CMR metadata. The DMR++ survey samples from it. |
 | `tests/` | Offline tests for all of the above. |
