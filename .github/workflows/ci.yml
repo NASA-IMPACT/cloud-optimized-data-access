@@ -33,13 +33,17 @@ jobs:
       - run: uvx ruff@0.17.5 check
       - run: uvx ruff@0.17.5 format --check
   deck:
-    name: Deck build
+    name: Deck build (${{ matrix.deck }})
     runs-on: ubuntu-latest
     permissions:
       contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        deck: [coda-presentation, nasa-data-census]
     defaults:
       run:
-        working-directory: decks/coda-presentation
+        working-directory: decks/${{ matrix.deck }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

@@ -28,6 +28,18 @@ updates:
         update-types: ["minor", "patch"]
     labels: [dependencies, deck]
 
+  - package-ecosystem: npm
+    directory: /decks/nasa-data-census
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      census-deck:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    labels: [dependencies, deck]
+
   - package-ecosystem: github-actions
     directory: /
     schedule:
