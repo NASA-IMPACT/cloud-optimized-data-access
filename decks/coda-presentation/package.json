@@ -11,7 +11,7 @@
     "@alukach/slidev-addon-qrcode": "^0.1.0",
     "@slidev/cli": "^53.2.1",
     "@slidev/theme-default": "^0.25.0",
-    "vue": "^3.5.45"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "esbuild": "^0.28.0"
