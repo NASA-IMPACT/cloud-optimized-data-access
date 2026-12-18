@@ -594,7 +594,7 @@ wheels = [
 
 [[package]]
 name = "earthaccess"
-version = "0.19.0"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fsspec" },
@@ -608,9 +608,9 @@ dependencies = [
     { name = "tinynetrc" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/20/4d/3bc8fefaa06e50dbcc7ae6c2bdfc09d7db92a091e0dd7e556a2953eeebaa/earthaccess-0.19.0.tar.gz", hash = "sha256:dc22ff4fdad5b6ca9e278ed3da0892d5187878dc0b0b7a7dd912d2b729f78fdf", size = 12850320, upload-time = "2026-09-04T00:37:57.744Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/30/99c00ad04514ae9933930850b8d1626ead8f475294e123e989ff3bf870e2/earthaccess-1.0.0.tar.gz", hash = "sha256:aa629d2f3cef463aa32e4a6f54014c37ac4f6246fe7de5092c5727235e537329", size = 12897789, upload-time = "2026-11-24T19:45:42.867Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/a8/59d73f510540e680c5d6232995e47e39603d262f6ec9b8b8879a9bbe912f/earthaccess-0.19.0-py3-none-any.whl", hash = "sha256:ca5535d80447714d89d733f91d7e427be68aa5fcc64f4c2f4d1819e6113b8a6d", size = 78741, upload-time = "2026-09-04T00:37:55.801Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/73/437d562ef7c2954aec63e95006da53cd4f8f809abc5111aa5f3810150a42/earthaccess-1.0.0-py3-none-any.whl", hash = "sha256:4d4a6078587da9f07480f66801ffad4afde4b5b2207f982387c32f8d8511f4ed", size = 84015, upload-time = "2026-11-24T19:45:41.031Z" },
 ]
 
 [[package]]
